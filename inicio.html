@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inicio</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+<main>
+    <div class="sidebar">
+        <nav>
+            <ul>
+                <li><a href="inicio.html">inicio</a></li>
+                <li><a href="perfil.html">perfil</a></li>
+                <li><a href="postcontainer">publicaciones</a></li>
+                <li><a href="login.html">salir</a></li>
+            </ul>
+        </nav>
+    </div>
+    
+    <div class="content-area">
+        <div class="content">
+            <h1>inicio</h1>
+        </div>
+        
+        <div class="publicaciones-form">
+            <h2>Crear Publicación</h2>
+            <form id="postform">
+                <input type="text" id="posttitle" placeholder="Titulo" required>
+                <textarea id="postcontent" placeholder="¿Qué estás pensando?" required></textarea>
+                <label for="postimage" class="subir-imagen">Subir imagen:</label>
+                    <input type="file" id="postimage" accept="image/*">
+                
+                <button id="comentar">Publicar</button>
+            </form>
+            <div id="preview-container">
+                <img id="image-preview" src="" alt="Vista previa" style="display:none;">
+            </div>
+        </div>
+
+        <div id="postcontainer" class="post-list"></div>
+        
+
+        <div class="publicaciones-recientes">
+            <h2>Publicaciones recientes</h2>
+            <ul>
+                <li><a href="#">Publicación 1</a></li>
+                <li><a href="#">Publicación 2</a></li>
+                <li><a href="#">Publicación 3</a></li>
+            </ul>
+        </div>
+    </div>
+</main>
+<script src="scrip.js" defer></script>
+</body>
+</html>
